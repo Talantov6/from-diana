@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d2c">
+<title>Для Дианы ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap');
+:root{--night:#10091f;--violet:#a77bff;--pink:#ff9acb;--cream:#fff5eb;--gold:#f7d99a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:#fff;font-family:Manrope, sans-serif;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}.flake{position:absolute;top:-20px;color:#fff;opacity:.8;text-shadow:0 0 10px #c9b6ff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.screen{min-height:100svh;position:relative;display:none;overflow:hidden}.screen.active{display:flex;animation:fadeIn 1s ease both}@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+#home{align-items:center;justify-content:center;text-align:center;padding:35px 20px;background:radial-gradient(ellipse at 50% 70%,#59327a 0%,#24143e 36%,#10091f 76%)}
+.aurora{position:absolute;inset:-20%;background:radial-gradient(ellipse at 30% 30%,#a36aff22,transparent 40%),radial-gradient(ellipse at 70% 60%,#ff8bc51c,transparent 42%);filter:blur(20px);animation:aurora 9s ease-in-out infinite alternate}@keyframes aurora{to{transform:translate(4%, -3%) scale(1.08)}}
+.hero{position:relative;z-index:2;max-width:760px}.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:#d9c4ff;font-size:.68rem;margin-bottom:22px}.hero h1{font:600 clamp(2.5rem,7vw,5.8rem)/1.04 'Cormorant Garamond',serif;margin:0 auto 20px;text-shadow:0 0 35px #b98cff55}.hero h1 em{color:#f5b4db;font-style:normal}.subtitle{color:#e6d9f4;font-weight:300;letter-spacing:.04em;line-height:1.8}.glow-btn{border:1px solid #e4c5ff88;color:white;background:linear-gradient(120deg,#8c59d9,#bd75bd);padding:15px 42px;border-radius:999px;box-shadow:0 0 25px #ae79ff66, inset 0 1px #ffffff55;transition:.3s;margin-top:28px}.glow-btn:hover{transform:translateY(-3px);box-shadow:0 0 38px #c18affaa}.candle-wrap{margin:42px auto 0;position:relative;width:100px;height:130px}.flame{position:absolute;left:42px;top:0;width:18px;height:30px;border-radius:80% 0 80% 80%;transform:rotate(45deg);background:linear-gradient(#fff6b1,#ff9c40 70%,#ff5a6a);box-shadow:0 0 20px 9px #ffb65b77;animation:flicker .9s infinite alternate}.wick{position:absolute;top:26px;left:49px;width:3px;height:15px;background:#392339}.candle{position:absolute;bottom:0;left:25px;width:50px;height:82px;border-radius:8px 8px 5px 5px;background:linear-gradient(90deg,#d6b8ff,#fff0f6 45%,#b994e6);box-shadow:0 0 40px #d2a8ff44}.candle:after{content:"";position:absolute;top:8px;left:8px;width:34px;height:2px;background:#fff8}@keyframes flicker{to{transform:rotate(39deg) scale(.9);opacity:.8}}
+#quiz{align-items:center;justify-content:center;text-align:center;padding:35px 20px;background:radial-gradient(ellipse at 50% 50%,#44275f,#170e2c 70%)}.panel{position:relative;z-index:2;width:min(560px,100%);padding:clamp(25px,6vw,48px);border:1px solid #d4b6ff44;border-radius:28px;background:#241638c9;box-shadow:0 20px 80px #0006,0 0 35px #b68aff20;backdrop-filter:blur(12px)}.tiny-star{color:#f8c9e7;font-size:1.3rem;letter-spacing:.5em}.panel h2{font:600 clamp(2rem,5vw,3.3rem) 'Cormorant Garamond',serif;margin:15px 0 8px}.panel p{color:#d8c9e8;line-height:1.7}.answer{width:100%;margin-top:18px;border:1px solid #c9a7ed66;background:#130d20;color:white;border-radius:14px;padding:16px 18px;text-align:center;outline:none}.answer:focus{border-color:#e2b9ff;box-shadow:0 0 0 3px #bd83ff22}.hint{min-height:24px;color:#ffc0dc;font-size:.9rem;margin-top:12px}
+#garden{align-items:center;justify-content:center;text-align:center;padding:35px 20px;background:radial-gradient(ellipse at 50% 70%,#4a225a,#150d28 75%)}.garden-content{position:relative;z-index:2;width:min(760px,100%)}.garden-content h2{font:600 clamp(2.4rem,6vw,4.5rem) 'Cormorant Garamond',serif;margin:0 0 8px}.garden-content p{color:#e6d2ec}.bouquet{height:260px;position:relative;margin:10px auto 0;max-width:520px}.rose{position:absolute;bottom:48px;width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#ffdfec 0 10%,#ff80b5 12% 24%,#d92d78 27% 42%,#ff9bc6 45% 55%,#b91e66 58%);box-shadow:0 0 22px #ff75b655;transform:scale(0);animation:bloom .8s cubic-bezier(.2,1.7,.4,1) forwards}.rose:before,.rose:after{content:"";position:absolute;inset:5px;border:5px solid #ffb1d1;border-radius:50%;transform:rotate(35deg)}.rose:after{inset:11px;border-color:#e9438d;transform:rotate(-30deg)}@keyframes bloom{to{transform:scale(1)}}.stem{position:absolute;bottom:0;left:50%;height:130px;width:3px;background:linear-gradient(#5ebd84,#1f714b);transform-origin:bottom;transform:rotate(var(--r));border-radius:5px}.leaf{position:absolute;width:35px;height:15px;background:linear-gradient(90deg,#236c4b,#77c78b);border-radius:100% 0 100% 0;bottom:95px;left:calc(50% + var(--x));transform:rotate(var(--a))}.butterfly{position:absolute;left:50%;top:25px;font-size:44px;filter:drop-shadow(0 0 14px #ffc1e8);animation:butterfly 3.2s ease-in-out forwards;z-index:3}@keyframes butterfly{0%{transform:translate(-170px,100px) rotate(-20deg) scale(.4);opacity:0}25%{opacity:1}55%{transform:translate(90px,-20px) rotate(15deg) scale(1.1)}100%{transform:translate(0,95px) rotate(0) scale(.1);opacity:0}}
+.mail-card{display:none;margin:4px auto 0;max-width:370px;padding:18px;border:1px solid #f7c3dc88;border-radius:16px;background:linear-gradient(135deg,#fff0f5,#e9d6ff);color:#754a78;box-shadow:0 12px 40px #0004;animation:rise .9s ease both}.mail-card.show{display:block}@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.9)}to{opacity:1;transform:none}}.mail-card .stamp{font-size:2rem}.mail-card p{color:#815d83;margin:5px}.mail-card button{background:#8954ad;color:white;border:0;border-radius:30px;padding:11px 28px;margin-top:10px}
+#letter{align-items:center;justify-content:center;padding:45px 18px;background:radial-gradient(ellipse at 50% 40%,#58366d,#170d2a 75%)}.letter-stage{width:min(720px,100%);position:relative;z-index:2;text-align:center}.envelope{width:min(390px,90vw);height:245px;margin:0 auto 18px;position:relative;background:#dcb6d7;border-radius:7px;box-shadow:0 20px 60px #0005;overflow:hidden;transition:opacity .6s,transform .6s}.env-back{position:absolute;inset:0;background:#b987bd}.env-paper{position:absolute;left:7%;right:7%;bottom:10px;height:190px;background:#fff8f2;color:#8a6484;padding:22px;font:italic 1.2rem 'Cormorant Garamond',serif;transition:transform 1.2s ease;z-index:1}.env-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:195px solid transparent;border-right:195px solid transparent;border-top:135px solid #f0c9df;transform-origin:top;transition:transform .8s;z-index:3}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#d49fc4 50%),linear-gradient(215deg,transparent 49%,#e7b9d3 50%);z-index:2;pointer-events:none}.envelope.open .env-flap{transform:rotateX(180deg)}.envelope.open .env-paper{transform:translateY(-165px)}.seal{position:absolute;z-index:4;left:calc(50% - 19px);top:112px;width:38px;height:38px;border-radius:50%;background:#a84775;color:#ffe4ef;display:grid;place-items:center;box-shadow:0 3px 12px #7e3655}.envelope.open .seal{opacity:0}.open-btn{border:0;border-radius:30px;padding:12px 34px;background:#b778c7;color:white;box-shadow:0 0 25px #d5a0ed55}.letter-paper{display:none;text-align:left;position:relative;margin:20px auto 0;padding:clamp(25px,6vw,52px);max-width:650px;background:linear-gradient(135deg,#fffaf4,#f8eaf5);color:#604765;border-radius:5px;box-shadow:0 18px 60px #0006;transform-origin:top;line-height:1.85;font:500 clamp(1.1rem,2.5vw,1.38rem)/1.7 'Cormorant Garamond',serif}.letter-paper.show{display:block;animation:unfold 1.4s cubic-bezier(.2,.8,.2,1) both}@keyframes unfold{from{opacity:0;transform:perspective(700px) rotateX(-70deg) translateY(-20px);max-height:0}to{opacity:1;transform:none;max-height:1200px}}.letter-paper:before{content:"✦";position:absolute;right:25px;top:12px;color:#d59ab9;font-size:1.5rem}.letter-paper p{margin:0 0 15px}.signature{text-align:right;font:italic 600 1.7rem 'Cormorant Garamond',serif;color:#a04e83;margin-top:22px}.next{display:none;margin:20px auto 0}.next.show{display:inline-block}
+#final{align-items:center;justify-content:center;text-align:center;padding:35px 20px;background:linear-gradient(#182b52,#7197bd 58%,#e0eaf4 100%);color:#fff}.final-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,#fff8,transparent 48%)}.moon{position:absolute;top:10%;right:14%;width:90px;height:90px;border-radius:50%;background:#fff4d9;box-shadow:0 0 55px 20px #fff5}.snow-ground{position:absolute;bottom:-5%;left:-5%;width:110%;height:30%;background:#f4f8ff;border-radius:50% 50% 0 0;box-shadow:0 -10px 50px #fff9}.snowman{position:absolute;bottom:13%;width:90px;height:130px;z-index:2}.snowman.left{left:8%}.snowman.right{right:8%;transform:scale(.8)}.snowman .body{position:absolute;bottom:0;left:10px;width:75px;height:75px;background:#fff;border-radius:50%;box-shadow:inset -8px -5px 12px #a9c4df}.snowman .head{position:absolute;bottom:62px;left:22px;width:52px;height:52px;background:#fff;border-radius:50%;box-shadow:inset -6px -4px 10px #b9cde1}.eyes{position:absolute;top:18px;left:14px;width:5px;height:5px;border-radius:50%;background:#28344a;box-shadow:18px 0 #28344a}.nose{position:absolute;top:26px;left:24px;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:19px solid #f28c51}.hat{position:absolute;z-index:2;bottom:108px;left:17px;width:62px;height:9px;background:#55366d;border-radius:5px}.hat:before{content:"";position:absolute;bottom:7px;left:14px;width:34px;height:25px;background:#55366d;border-radius:5px 5px 0 0}.scarf{position:absolute;z-index:3;bottom:60px;left:19px;width:58px;height:10px;background:#d65c9b;border-radius:5px;transform:rotate(5deg)}.final-text{position:relative;z-index:4;max-width:800px;margin-top:-10vh;text-shadow:0 3px 20px #243b63}.final-text .small{letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:#fff}.final-text h2{font:700 clamp(3.3rem,10vw,7.5rem)/.95 'Cormorant Garamond',serif;margin:20px 0;color:#fff;text-shadow:0 0 28px #fff9,0 6px 20px #334c77}.final-text p{font-size:clamp(1rem,2.5vw,1.25rem);line-height:1.8;color:#f5f8ff}.sparkle{position:absolute;color:#fff;animation:twinkle 2s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.25;transform:scale(.6)}}.hidden{display:none!important}
+@media(max-width:520px){.candle-wrap{margin-top:30px}.bouquet{height:220px}.rose{width:34px;height:34px}.envelope{height:220px}.env-flap{border-left-width:45vw;border-right-width:45vw}.snowman.left{left:0;transform:scale(.75);transform-origin:bottom left}.snowman.right{right:0;transform:scale(.65);transform-origin:bottom right}.final-text{margin-top:-14vh}}
+@keyframes tapSpark{to{transform:translateY(-24px) scale(1.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* refined photo-led scenes */
+#garden{background:radial-gradient(ellipse at 50% 58%,#553064 0%,#21112f 48%,#0d0818 100%)}
+#garden:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 18%,#f5c7ff22,transparent 25%),radial-gradient(circle at 85% 80%,#ff9bc522,transparent 30%);pointer-events:none}
+.garden-content{max-width:820px}
+.bouquet{height:clamp(260px,38vw,390px);max-width:660px;width:100%;margin:12px auto 4px;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.bouquet-photo{position:relative;width:min(94%,590px);height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 22px 28px #0008) drop-shadow(0 0 24px #f18acb35);opacity:0;transform:translateY(35px) scale(.9);animation:bouquetReveal 1.7s cubic-bezier(.18,.8,.2,1) 1.1s forwards}
+@keyframes bouquetReveal{to{opacity:1;transform:translateY(0) scale(1)}}
+.bouquet .butterfly{font-size:48px;left:16%;top:8%;animation:butterfly 3.4s ease-in-out forwards;filter:drop-shadow(0 0 15px #ffb9ed)}
+#garden .garden-content h2{text-shadow:0 0 28px #e8a9ff44}
+#garden .garden-content>p{max-width:530px;margin:0 auto;color:#eadcf4}
+.mail-card{position:relative;z-index:5;margin:0 auto 10px;max-width:390px;background:linear-gradient(145deg,#fff9f5,#f0d9ed);border:1px solid #ffe4f6;box-shadow:0 16px 60px #0007,0 0 32px #e6a7ff22;padding:20px 26px}
+.mail-card button{background:linear-gradient(120deg,#8652aa,#b66eae);box-shadow:0 5px 18px #9e5eb655}
+#final{isolation:isolate;min-height:100svh;background:#111020 url('winter-finale.webp') center center/cover no-repeat;align-items:center;justify-content:center;overflow:hidden}
+#final:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,#100b20aa 0%,#160d28a8 48%,#130c25a8 100%),linear-gradient(0deg,#09071655,transparent 55%)}
+#final:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 52% 43%,transparent 10%,#0a071b55 100%)}
+#final .final-glow{z-index:2;background:radial-gradient(ellipse at 50% 50%,#d7b7ff20,transparent 60%)}
+#final .moon,#final .snow-ground,#final .snowman{display:none}
+.final-text{z-index:4;margin:0 auto;padding:clamp(26px,5vw,58px);width:min(760px,calc(100% - 28px));border:1px solid #ead6ff55;border-radius:28px;background:linear-gradient(135deg,#1c1239b8,#170e2ca8);backdrop-filter:blur(7px);box-shadow:0 25px 90px #05030c88,0 0 50px #c69aff22;text-align:center;animation:finalReveal 1.7s ease both}
+@keyframes finalReveal{from{opacity:0;transform:translateY(35px) scale(.97)}to{opacity:1;transform:none}}
+.final-text .small{letter-spacing:.28em;line-height:1.8;color:#f1d9ff}
+.final-text h2{font-weight:600;font-size:clamp(3.2rem,9vw,7rem);line-height:.98;margin:22px 0;color:#fff1fb;text-shadow:0 0 12px #ffb9e9,0 0 42px #bd7bffb0,0 5px 22px #090515}
+.final-text p{font-size:clamp(1rem,2.5vw,1.25rem);color:#f8eafa;text-shadow:0 2px 10px #10091f;max-width:590px;margin:0 auto;line-height:1.85}
+.final-sparkle{position:absolute;z-index:3;color:#fff5d8;text-shadow:0 0 15px #fff;animation:twinkle 2.4s ease-in-out infinite alternate;pointer-events:none}
+@media(max-width:600px){#final{background-position:34% center}.final-text{padding:28px 20px;margin-top:0}.final-text h2{font-size:clamp(3rem,13vw,5rem)}.final-text .small{font-size:.62rem;letter-spacing:.18em}.bouquet{height:260px}.mail-card{margin-top:0}}
+
+
+/* V3: cinematic photo scenes, richer interactions and mobile polish */
+#garden{background:radial-gradient(ellipse at 50% 50%,#281535dd,#10091ff2 78%),url('roses.webp') center/cover fixed}
+.bouquet{height:auto;max-width:560px;width:min(92vw,560px);aspect-ratio:560/390;margin:24px auto 12px;border-radius:24px;overflow:hidden;position:relative;background:url('roses.webp') center 52%/cover no-repeat;box-shadow:0 24px 75px #0009,0 0 42px #e9a5ff33;border:1px solid #f8d8ff66;animation:bouquetReveal 1.4s cubic-bezier(.2,.8,.2,1) both}
+.bouquet:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#160b27a8,transparent 42%);pointer-events:none}
+.bouquet .stem,.bouquet .leaf,.bouquet .rose{display:none}
+.butterfly{left:12%;top:14%;font-size:clamp(32px,6vw,54px);animation:butterflyPhoto 4.2s ease-in-out forwards;z-index:4}
+@keyframes butterflyPhoto{0%{transform:translate(-70px,95px) rotate(-25deg) scale(.45);opacity:0}18%{opacity:1}48%{transform:translate(210px,-35px) rotate(18deg) scale(1.12)}75%{transform:translate(330px,65px) rotate(-10deg) scale(.9);opacity:1}100%{transform:translate(410px,-20px) rotate(20deg) scale(.4);opacity:0}}
+@keyframes bouquetReveal{from{opacity:0;transform:translateY(28px) scale(.94);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+#final{background:linear-gradient(180deg,#100b28aa,#16102dcc 65%,#140d25aa),url('winter-finale.webp') center/cover no-repeat;isolation:isolate}
+#final:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10091f55,#10091f11 50%,#10091f55);z-index:-1}
+#final .final-glow{background:radial-gradient(ellipse at 50% 42%,#fff2,transparent 55%)}
+#final .moon,#final .snow-ground,#final .snowman{display:none}
+.final-text{margin:0 auto;padding:clamp(28px,5vw,55px);width:min(820px,94vw);border:1px solid #ead7ff55;border-radius:28px;background:linear-gradient(135deg,#1c123c9c,#21102d70);backdrop-filter:blur(5px);box-shadow:0 20px 90px #0005,0 0 45px #c28aff22;animation:finalReveal 2s cubic-bezier(.2,.8,.2,1) both}
+.final-text .small{letter-spacing:.25em}
+.final-text h2{font-size:clamp(3.2rem,9vw,7rem);line-height:1.02;color:#fff2fb;text-shadow:0 0 18px #f4b7ffcc,0 0 55px #b879ff99,0 5px 20px #171027}
+.final-text p{margin:0 auto;max-width:560px}
+@keyframes finalReveal{from{opacity:0;transform:translateY(35px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.progress{position:fixed;z-index:30;top:0;left:0;right:0;height:3px;background:#ffffff12;pointer-events:none}
+.progress span{display:block;height:100%;width:20%;background:linear-gradient(90deg,#c28aff,#ffb4d7);box-shadow:0 0 12px #d4a1ff;transition:width .7s ease}
+.step-label{position:fixed;z-index:25;right:14px;top:14px;padding:7px 12px;border:1px solid #ffffff24;border-radius:99px;background:#170d2c99;color:#f4dafa;font-size:11px;letter-spacing:.08em;backdrop-filter:blur(8px)}
+#final .final-text .small{color:#f3d7ff}
+.replay-btn{display:inline-block;margin-top:25px;padding:12px 25px;border-radius:99px;border:1px solid #f6d9ff88;background:#ffffff18;color:#fff;box-shadow:0 0 22px #d59bff33}
+.replay-btn:hover{background:#ffffff2b;transform:translateY(-2px)}
+.mail-card{position:relative;z-index:5}
+@media(max-width:520px){
+ #garden{background-attachment:scroll}
+ .bouquet{width:min(94vw,460px);aspect-ratio:1.25/1}
+ .butterfly{animation-name:butterflyMobile}
+ @keyframes butterflyMobile{0%{transform:translate(-35px,70px) scale(.4);opacity:0}20%{opacity:1}55%{transform:translate(130px,-30px) scale(1.05)}100%{transform:translate(240px,20px) scale(.4);opacity:0}}
+ #final{background-position:42% center}
+ .final-text{margin:0 auto;padding:26px 18px}
+ .final-text h2{font-size:clamp(3rem,13vw,5rem)}
+}
+
+
+/* V4 — immersive winter interlude and refined interface */
+body{background:#10091f}
+.screen{isolation:isolate}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 25%,#08051135 100%);z-index:0}
+.hero,.panel,.garden-content,.letter-stage,.final-text,.wish-wrap{z-index:2}
+.progress{height:4px;background:#ffffff16}
+.progress span{background:linear-gradient(90deg,#9c70ff,#f6b4df,#ffe3a8);box-shadow:0 0 15px #d6a6ff}
+.step-label{top:16px;right:16px;letter-spacing:.1em;font-size:10px}
+.snow-toggle{position:fixed;z-index:26;left:15px;top:13px;border:1px solid #ffffff35;border-radius:30px;background:#170d2cb8;color:#f9eaff;padding:8px 12px;font-size:11px;backdrop-filter:blur(9px);box-shadow:0 5px 22px #0003}
+.snow-toggle span{margin-left:4px}
+#snow .flake{will-change:transform;filter:drop-shadow(0 0 4px #fff8)}
+#wish{align-items:center;justify-content:center;text-align:center;padding:65px 18px 35px;background:radial-gradient(ellipse at 50% 48%,#53366d 0%,#211433 48%,#10091f 100%)}
+.wish-aurora{position:absolute;inset:-25%;background:radial-gradient(ellipse at 25% 35%,#9e70ff38,transparent 38%),radial-gradient(ellipse at 75% 65%,#ff9cc52b,transparent 42%);filter:blur(25px);animation:aurora 10s ease-in-out infinite alternate}
+.wish-wrap{position:relative;width:min(700px,100%);display:flex;flex-direction:column;align-items:center}
+.wish-kicker{font-size:.67rem;letter-spacing:.32em;color:#e3caff;margin:0 0 10px}
+.snowglobe{position:relative;width:min(390px,78vw);aspect-ratio:1/1.08;margin:14px auto 10px;cursor:pointer;filter:drop-shadow(0 25px 45px #0008);animation:globeFloat 5s ease-in-out infinite}
+@keyframes globeFloat{50%{transform:translateY(-9px) rotate(.5deg)}}
+.globe-scene{position:absolute;left:7%;top:4%;width:86%;height:78%;border-radius:50% 50% 46% 46%;overflow:hidden;background:radial-gradient(circle at 35% 25%,#b5b6e6 0%,#53628e 33%,#26355e 70%,#17213e 100%);border:2px solid #e5dcff99;box-shadow:inset 0 0 30px #fff7,inset 0 -25px 45px #0b173f88}
+.globe-shine{position:absolute;z-index:4;left:17%;top:8%;width:22%;height:45%;border-radius:50%;background:linear-gradient(100deg,#fff9,transparent);filter:blur(5px);transform:rotate(24deg);pointer-events:none}
+.globe-moon{position:absolute;right:19%;top:18%;width:42px;height:42px;border-radius:50%;background:#fff0ce;box-shadow:0 0 35px 12px #fff2a866}
+.globe-star{position:absolute;z-index:5;left:47%;top:22%;font-size:42px;color:#fff2b5;text-shadow:0 0 12px #fff,0 0 35px #ffe6a6;animation:starPulse 1.8s ease-in-out infinite;transition:transform .5s}
+@keyframes starPulse{50%{transform:scale(1.25) rotate(18deg);text-shadow:0 0 20px #fff,0 0 55px #ffe6a6}}
+.globe-hill{position:absolute;bottom:-13%;left:-12%;width:125%;height:48%;border-radius:50% 50% 0 0;background:linear-gradient(160deg,#eff4ff,#a9c3e6 72%,#7d9ac4)}
+.mini-tree{position:absolute;z-index:3;bottom:26%;width:0;height:0;border-left:43px solid transparent;border-right:43px solid transparent;border-bottom:105px solid #244e54;filter:drop-shadow(0 3px 3px #14283a)}
+.mini-tree:before{content:"";position:absolute;left:-34px;top:36px;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:85px solid #397565}
+.mini-tree i{position:absolute;z-index:2;left:-4px;top:17px;width:8px;height:8px;border-radius:50%;background:#ffd99b;box-shadow:0 22px #f5b4d7, -18px 40px #ffe9a5, 20px 55px #d4baff, 0 70px #ffd99b, 0 0 12px #ffe5ae}
+.tree-a{left:9%;transform:scale(.72);transform-origin:bottom}
+.tree-b{right:3%;transform:scale(.9);transform-origin:bottom;border-bottom-color:#1d454f}
+.mini-house{position:absolute;z-index:4;bottom:24%;left:38%;width:83px;height:61px;background:#7d5c78;border:2px solid #e8d8ef;box-shadow:0 0 20px #fff4}
+.mini-house:before{content:"";position:absolute;left:-10px;top:-33px;width:0;height:0;border-left:50px solid transparent;border-right:50px solid transparent;border-bottom:37px solid #b36f9d}
+.mini-house span{position:absolute;left:14px;top:13px;width:17px;height:21px;background:#ffe6a2;box-shadow:36px 0 #ffe6a2,0 0 18px #ffe6a2}
+.globe-base{position:absolute;z-index:5;bottom:0;left:14%;width:72%;height:24%;border-radius:15px 15px 35px 35px;background:linear-gradient(100deg,#47305f,#a477ad 45%,#49305d);border:2px solid #d9bde7;box-shadow:inset 0 5px 9px #fff5,0 15px 25px #0006;display:flex;align-items:center;justify-content:space-evenly;color:#f8d9ff;text-shadow:0 0 10px #fff}
+.globe-snow{position:absolute;z-index:4;inset:5% 7% 20%;overflow:hidden;border-radius:50%;pointer-events:none}
+.globe-flake{position:absolute;top:-10px;color:#fff;opacity:.9;animation:globeFall linear infinite}
+.wish-instruction{color:#e6d5f2;letter-spacing:.08em;font-size:.9rem;margin:4px 0}
+.wish-message{min-height:24px;color:#ffe0f0;text-shadow:0 0 15px #f3a6d4;margin:5px 0;font:italic 1.3rem 'Cormorant Garamond',serif}
+.wish-next{opacity:0;transform:translateY(12px);pointer-events:none;margin-top:8px;transition:.6s}
+.wish-next.ready{opacity:1;transform:none;pointer-events:auto}
+.snowglobe.activated .globe-star{transform:scale(2.3) rotate(180deg);color:#fff;text-shadow:0 0 30px #fff,0 0 80px #ffe6a6}
+.snowglobe.activated{animation:globeCelebrate .9s ease}
+@keyframes globeCelebrate{35%{transform:scale(1.05) rotate(-2deg)}70%{transform:scale(.98) rotate(2deg)}}
+.firework{position:fixed;z-index:40;pointer-events:none;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px var(--spark);animation:firework .95s ease-out forwards}
+@keyframes firework{to{transform:translate(var(--x),var(--y)) scale(.1);opacity:0}}
+@keyframes globeFall{to{transform:translateY(330px) rotate(220deg);opacity:.1}}
+@media(max-width:520px){.step-label{top:13px;right:10px}.snow-toggle{left:9px;top:10px;padding:7px 9px}.wish-kicker{font-size:.58rem;letter-spacing:.2em}.snowglobe{width:min(340px,82vw)}}
+@media(prefers-reduced-motion:reduce){.snowglobe,.globe-star,.wish-aurora{animation:none!important}}
+
+
+/* V5 performance and visual refinement */
+*{-webkit-tap-highlight-color:transparent}
+.screen{contain:layout paint;min-height:100svh}
+#snow{contain:strict}
+#snow .flake{will-change:transform;animation-timing-function:linear}
+.aurora,.wish-aurora{will-change:transform;opacity:.75}
+.bouquet{background-image:url('roses.webp');box-shadow:0 18px 45px #0008,0 0 25px #e9a5ff22}
+#final{background-image:linear-gradient(180deg,#100b28aa,#16102dcc 65%,#140d25aa),url('winter-finale.webp')}
+#wish{background:radial-gradient(ellipse at 50% 45%,#47305d,#171025 75%)}
+#constellation{align-items:center;justify-content:center;text-align:center;padding:68px 18px 35px;background:radial-gradient(ellipse at 50% 35%,#29365d,#12152e 65%,#0b0b1d)}
+.constellation-sky{position:absolute;inset:0;background:radial-gradient(circle at 20% 18%,#ffffff12 0 1px,transparent 2px),radial-gradient(circle at 70% 32%,#ffffff15 0 1px,transparent 2px);background-size:90px 80px,130px 120px;opacity:.8}
+.constellation-wrap{position:relative;z-index:2;width:min(660px,100%)}
+.constellation-title{font:600 clamp(2.4rem,6vw,4rem) 'Cormorant Garamond',serif;margin:12px 0 4px;text-shadow:0 0 25px #9fc4ff55}
+.constellation-copy{color:#d5d9f2;line-height:1.7;margin:0 auto 15px}
+.sky-card{position:relative;width:min(500px,94vw);height:clamp(250px,65vw,350px);margin:15px auto;border-radius:26px;overflow:hidden;border:1px solid #d9e5ff55;background:radial-gradient(ellipse at 50% 65%,#344d70,#172544 65%,#10172e);box-shadow:0 18px 55px #0006,inset 0 0 35px #b4d5ff16}
+.sky-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 20%,#fff 0 1px,transparent 2px),radial-gradient(circle at 66% 16%,#fff 0 1px,transparent 2px),radial-gradient(circle at 85% 40%,#fff 0 1px,transparent 2px);background-size:75px 65px,100px 90px,130px 110px;opacity:.65}
+.star-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.star-lines path{fill:none;stroke:#e7d5ff;stroke-width:1.7;stroke-dasharray:5 8;opacity:0;filter:drop-shadow(0 0 5px #d9b7ff);transition:opacity .7s}
+.sky-card.complete .star-lines path{opacity:.85;stroke-dasharray:500;stroke-dashoffset:500;animation:drawStars 1.5s ease forwards}
+@keyframes drawStars{to{stroke-dashoffset:0}}
+.sky-star{position:absolute;z-index:3;transform:translate(-50%,-50%);border:0;background:transparent;color:#7184ad;font-size:clamp(24px,6vw,38px);padding:8px;text-shadow:0 0 12px #b8caff;transition:transform .3s,color .3s;cursor:pointer}
+.sky-star:focus-visible{outline:2px solid #fff;border-radius:50%}
+.sky-star.lit{color:#fff2b0;text-shadow:0 0 10px #fff,0 0 30px #ffe7a1;transform:translate(-50%,-50%) scale(1.35)}
+.sky-horizon{position:absolute;bottom:-40%;left:-15%;width:130%;height:75%;border-radius:50%;background:linear-gradient(#b7cce5,#536c92 45%,#243954);box-shadow:0 -8px 25px #d7e7ff33}
+.sky-tree{position:absolute;z-index:2;bottom:7%;left:8%;color:#193d46;font-size:90px;transform:scaleX(.7);text-shadow:0 0 8px #9ac3c5}
+.sky-tree.second{left:auto;right:7%;font-size:70px;bottom:5%}
+.star-count{font-size:.85rem;color:#f2e5ff;letter-spacing:.08em}
+.constellation-note{min-height:24px;color:#c9cce8;font:italic 1.1rem 'Cormorant Garamond',serif}
+.constellation-next{opacity:0;pointer-events:none;transform:translateY(10px);transition:.5s}
+.constellation-next.ready{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:520px){.sky-card{height:270px}.constellation-title{font-size:2.6rem}}
+@media(prefers-reduced-motion:reduce){.aurora,.wish-aurora,.snowglobe{animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="step-label" id="stepLabel">01 / 05 · НАЧАЛО</div>
+<button class="snow-toggle" id="snowToggle" onclick="toggleSnow()" aria-label="Изменить снег">❄ <span>Снег</span></button>
+<div id="snow" aria-hidden="true"></div>
+
+<section id="home" class="screen active">
+  <div class="aurora"></div>
+  <div class="hero">
+    <div class="eyebrow">✧ маленькое новогоднее чудо ✧</div>
+    <h1><em>Любимой Диане</em></h1>
+    <p class="subtitle">В эту волшебную ночь у меня есть кое-что особенное.<br>Только для тебя, моя девочка.</p>
+    <button class="glow-btn" onclick="go('quiz')">Начать ✨</button>
+    <div class="candle-wrap" aria-label="Горящая свеча"><div class="flame"></div><div class="wick"></div><div class="candle"></div></div>
+  </div>
+</section>
+
+<section id="quiz" class="screen">
+  <div class="aurora"></div>
+  <div class="panel">
+    <div class="tiny-star">✧ ✦ ✧</div>
+    <h2>Небольшой вопросик…</h2>
+    <p>Прежде чем открыть маленькое чудо, ответь на один вопрос:</p>
+    <h2 style="font-size:2.1rem;color:#f7c5e4">Какой мой знак зодиака?</h2>
+    <input id="zodiac" class="answer" type="text" placeholder="Напиши свой ответ…" autocomplete="off">
+    <button class="glow-btn" onclick="checkAnswer()">Ответить</button>
+    <div id="hint" class="hint" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="garden" class="screen">
+ <div class="aurora"></div>
+ <div class="garden-content">
+   <div class="eyebrow">для самой прекрасной ✧</div>
+   <h2>Цветы — для тебя</h2>
+   <p>Пусть этот маленький букет напомнит, как много ты для меня значишь.</p>
+   <div class="bouquet" id="bouquet">
+     <div class="butterfly">🦋</div>
+     <img class="bouquet-photo" src="roses.webp" alt="Роскошный букет живых розовых роз в нежной упаковке">
+   </div>
+   <div id="mailCard" class="mail-card">
+     <div class="stamp">💌</div><p><strong>Вам прислали письмо</strong></p>
+     <p>Одно очень тёплое послание…</p>
+     <button onclick="go('letter')">Открыть</button>
+   </div>
+ </div>
+</section>
+
+<section id="letter" class="screen">
+ <div class="letter-stage">
+   <div class="eyebrow">послание, написанное с любовью</div>
+   <div id="envelope" class="envelope">
+     <div class="env-back"></div><div class="env-paper">Для моей любимой Дианы<br>С любовью…</div><div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div>
+   </div>
+   <button id="openLetter" class="open-btn" onclick="openLetter()">Открыть письмо</button>
+   <article id="letterPaper" class="letter-paper">
+    <p>Знаешь, иногда лучше довериться человеку, чтобы потом моя жизнь стала счастливой. И этим человеком стала именно ты.</p>
+    <p>С тобой я почувствовал себя по-настоящему любимым — и продолжаю это чувствовать. Я хочу, чтобы ты никогда не чувствовала одиночество. Хочу, чтобы ты чувствовала меня рядышком и знала: если случилась какая-то проблема, лучше напиши мне)).</p>
+    <p>Ты самая лучшая у меня девочка во всей вселенной. Я благодарен тебе за каждый миг, прожитый с тобой. Спасибо тебе, моя любовь.</p>
+    <p>Поздравляю тебя с Новым годом! Спасибо тебе за этот самый лучший год. Пусть впереди у нас будет ещё очень много счастливых моментов, нежности, улыбок и воспоминаний.</p>
+    <div class="signature">Твой Тёма ♥</div>
+   </article>
+   <button id="nextBtn" class="glow-btn next" onclick="go('wish')">Дальше ❄</button>
+ </div>
+</section>
+
+
+<section id="wish" class="screen">
+ <div class="wish-aurora"></div>
+ <div class="wish-wrap">
+  <div class="wish-kicker">✧ ЕЩЁ ОДНО МАЛЕНЬКОЕ ЧУДО ✧</div>
+  <div class="snowglobe" id="snowglobe" role="button" tabindex="0" aria-label="Нажми на звезду внутри снежного шара">
+   <div class="globe-shine"></div>
+   <div class="globe-snow" id="globeSnow"></div>
+   <div class="globe-scene">
+    <div class="globe-moon"></div>
+    <div class="globe-star" id="globeStar">✦</div>
+    <div class="mini-tree tree-a"><i></i></div>
+    <div class="mini-tree tree-b"><i></i></div>
+    <div class="mini-house"><span></span></div>
+    <div class="globe-hill"></div>
+   </div>
+   <div class="globe-base"><span>✧</span><span>✧</span><span>✧</span></div>
+  </div>
+  <p class="wish-instruction">Коснись звёздочки внутри шара</p>
+  <p class="wish-message" id="wishMessage"> </p>
+  <button id="wishNext" class="glow-btn wish-next" onclick="go('constellation')">Дальше ✨</button>
+ </div>
+</section>
+
+
+<section id="constellation" class="screen">
+ <div class="constellation-sky"></div>
+ <div class="constellation-wrap">
+  <div class="wish-kicker">✧ СОБЕРИ МАЛЕНЬКОЕ СОЗВЕЗДИЕ ✧</div>
+  <h2 class="constellation-title">Пять звёзд для тебя</h2>
+  <p class="constellation-copy">Коснись каждой светящейся звезды, чтобы зажечь зимнее небо.</p>
+  <div class="sky-card" id="skyCard">
+   <svg class="star-lines" viewBox="0 0 320 270" aria-hidden="true">
+    <path id="starPath" d="M48 170 L104 74 L168 130 L240 55 L275 190" />
+   </svg>
+   <button class="sky-star" data-star="0" style="left:15%;top:60%" aria-label="Первая звезда">✦</button>
+   <button class="sky-star" data-star="1" style="left:33%;top:24%" aria-label="Вторая звезда">✦</button>
+   <button class="sky-star" data-star="2" style="left:53%;top:45%" aria-label="Третья звезда">✦</button>
+   <button class="sky-star" data-star="3" style="left:76%;top:18%" aria-label="Четвёртая звезда">✦</button>
+   <button class="sky-star" data-star="4" style="left:87%;top:68%" aria-label="Пятая звезда">✦</button>
+   <div class="sky-horizon"></div>
+   <div class="sky-tree">♠</div><div class="sky-tree second">♠</div>
+  </div>
+  <div class="star-count" id="starCount">Зажжено: 0 из 5</div>
+  <p class="constellation-note" id="constellationNote">Каждая звёздочка приближает финальное чудо ✨</p>
+  <button class="glow-btn constellation-next" id="constellationNext" onclick="go('final')">Увидеть финал ✨</button>
+ </div>
+</section>
+
+<section id="final" class="screen">
+ <div class="final-glow"></div>
+ <div class="final-sparkle" style="top:12%;left:12%;font-size:24px">✧</div><div class="final-sparkle" style="top:22%;right:13%;font-size:18px;animation-delay:.7s">✦</div><div class="final-sparkle" style="bottom:17%;left:19%;font-size:20px;animation-delay:1.2s">✧</div><div class="final-sparkle" style="bottom:13%;right:17%;font-size:26px;animation-delay:.4s">✦</div>
+ <div class="final-text">
+  <div class="small">для тебя — с самым тёплым чувством</div>
+  <h2>С новым годом,<br>принцесса!</h2>
+  <p>Пусть эта ночь принесёт тебе настоящее волшебство. ♥</p>
+  <button class="replay-btn" onclick="restartStory()">Пройти историю ещё раз ↻</button>
+ </div>
+</section>
+
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<34;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.45?'❄':'✧';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.setProperty('--drift',(Math.random()*100-50)+'px');snow.appendChild(f)}
+const storySteps=['home','quiz','garden','letter','wish','constellation','final'];
+function updateProgress(id){const i=storySteps.indexOf(id);document.getElementById('progressBar').style.width=((i+1)/storySteps.length*100)+'%';const names=['НАЧАЛО','ВОПРОС','БУКЕТ','ПИСЬМО','СНЕЖНЫЙ ШАР','СОЗВЕЗДИЕ','ФИНАЛ'];document.getElementById('stepLabel').textContent=String(i+1).padStart(2,'0')+' / 07 · '+names[i]}
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');updateProgress(id);window.scrollTo({top:0,behavior:'smooth'});if(id==='garden')startGarden();if(id==='wish')startWish()}
+function restartStory(){litStars.clear();document.querySelectorAll('.sky-star').forEach(x=>x.classList.remove('lit'));document.getElementById('starCount').textContent='Зажжено: 0 из 5';document.getElementById('skyCard').classList.remove('complete');document.getElementById('constellationNote').textContent='Каждая звёздочка приближает финальное чудо ✨';document.getElementById('constellationNext').classList.remove('ready');gardenStarted=false;letterOpened=false;wishStarted=false;wishDone=false;document.getElementById('wishMessage').textContent=' ';document.getElementById('wishNext').classList.remove('ready');document.getElementById('snowglobe').classList.remove('activated');document.getElementById('globeSnow').innerHTML='';document.getElementById('mailCard').classList.remove('show');document.getElementById('bouquet').querySelectorAll('.rose').forEach(x=>x.remove());document.getElementById('envelope').classList.remove('open');document.getElementById('openLetter').classList.remove('hidden');document.getElementById('letterPaper').classList.remove('show');document.getElementById('nextBtn').classList.remove('show');document.getElementById('zodiac').value='';document.getElementById('hint').textContent='';go('home')}
+updateProgress('home');
+document.addEventListener('pointerdown',e=>{if(e.target.closest('button,input'))return;const s=document.createElement('span');s.textContent='✦';s.style.cssText=`position:fixed;left:${e.clientX}px;top:${e.clientY}px;z-index:50;pointer-events:none;color:#ffd7f2;text-shadow:0 0 12px #e7aaff;font-size:20px;animation:tapSpark .8s ease-out forwards`;document.body.appendChild(s);setTimeout(()=>s.remove(),850)});
+function checkAnswer(){const v=document.getElementById('zodiac').value.trim().toLowerCase().replaceAll('ё','е');const hint=document.getElementById('hint');if(['лев','leo'].includes(v)){hint.textContent='Правильно! Для тебя уже летит маленькое чудо… ✨';setTimeout(()=>go('garden'),900)}else{hint.textContent='Не-а, попробуй ещё раз, моя хорошая 💜'}}
+document.getElementById('zodiac').addEventListener('keydown',e=>{if(e.key==='Enter')checkAnswer()});
+let gardenStarted=false;
+function startGarden(){if(gardenStarted)return;gardenStarted=true;setTimeout(()=>document.getElementById('mailCard').classList.add('show'),3900)}
+let letterOpened=false;
+function openLetter(){if(letterOpened)return;letterOpened=true;document.getElementById('envelope').classList.add('open');document.getElementById('openLetter').classList.add('hidden');setTimeout(()=>{document.getElementById('letterPaper').classList.add('show');document.getElementById('nextBtn').classList.add('show')},850)}
+
+let snowLevel=0;
+function toggleSnow(){
+ const flakes=[...document.querySelectorAll('#snow .flake')];
+ snowLevel=(snowLevel+1)%3;
+ flakes.forEach((f,i)=>{f.style.opacity=snowLevel===0?'.8':snowLevel===1?'.28':(i%2===0?'.95':'.12');f.style.animationDuration=snowLevel===2?'4s':snowLevel===1?'18s':(7+Math.random()*13)+'s'});
+ const label=document.querySelector('#snowToggle span');
+ label.textContent=snowLevel===0?'Снег':snowLevel===1?'Тихо':'Сильнее';
+}
+let wishStarted=false,wishDone=false;
+function startWish(){
+ if(wishStarted)return;wishStarted=true;
+ const field=document.getElementById('globeSnow');
+ for(let i=0;i<34;i++){const f=document.createElement('span');f.className='globe-flake';f.textContent='✦';f.style.left=Math.random()*100+'%';f.style.fontSize=(5+Math.random()*8)+'px';f.style.animationDuration=(3+Math.random()*5)+'s';f.style.animationDelay=(-Math.random()*7)+'s';field.appendChild(f)}
+}
+function activateWish(){
+ if(wishDone)return;wishDone=true;
+ const globe=document.getElementById('snowglobe');globe.classList.add('activated');
+ document.getElementById('wishMessage').textContent='✧ Пусть сбудется самое заветное ✧';
+ document.getElementById('wishNext').classList.add('ready');
+ for(let i=0;i<22;i++){const a=Math.PI*2*i/22;const f=document.createElement('span');f.className='firework';f.style.left='50%';f.style.top='43%';f.style.setProperty('--x',Math.cos(a)*(90+Math.random()*110)+'px');f.style.setProperty('--y',Math.sin(a)*(90+Math.random()*110)+'px');f.style.setProperty('--spark',['#ffd8f0','#e3c5ff','#fff0b8','#ffffff'][i%4]);document.body.appendChild(f);setTimeout(()=>f.remove(),1000)}
+}
+document.getElementById('snowglobe').addEventListener('click',activateWish);
+document.getElementById('snowglobe').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activateWish()}});
+
+
+let litStars=new Set();
+document.querySelectorAll('.sky-star').forEach(star=>star.addEventListener('click',()=>{
+ const n=Number(star.dataset.star);
+ if(litStars.has(n))return;
+ litStars.add(n);star.classList.add('lit');
+ document.getElementById('starCount').textContent='Зажжено: '+litStars.size+' из 5';
+ if(litStars.size===5){
+  document.getElementById('skyCard').classList.add('complete');
+  document.getElementById('constellationNote').textContent='Ты зажгла своё маленькое созвездие ✨';
+  document.getElementById('constellationNext').classList.add('ready');
+ }
+}));
+
+</script>
+</body>
+</html>
